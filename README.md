@@ -52,17 +52,6 @@ Cybersecurity ███████░░░
 
 ---
 
-## <img src="./pin.png" height="25"/> What You'll Find Here
-
-This profile contains my:
-
-* <img src="./statistic.png" height="25"/> Personal projects
-* <img src="./kompyuter.png" height="25"/> Backend experiments
-*  Cybersecurity projects
-* <img src="./Cybersecurity.png" height="25"/> Learning experiments
-
----
-
 ## <img src="./statistic.png" height="25"/> My Goal
 
 > **Become a strong software engineer capable of building secure, scalable, and reliable systems.**
