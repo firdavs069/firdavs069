@@ -1,62 +1,85 @@
 # Hi, I'm Firdavs <img src="./Smile.png" height="25"/> <img src="./gif.gif" width="42" heigh="25" align="right"/>
 
-Developer | Software Engineer
-
-I'm a developer focused on building practical software, learning backend engineering, and exploring cybersecurity.
-
-I enjoy turning ideas into working products and continuously improving my technical skills.
-
----
-
-What I Work With
-
-### Backend & Programming
-
-* <img src="./go.png" height="25"/>
-
-### Frontend
-
-* <img src="./html.png" height="25"/> 
-* <img src="./css.png" height="25"/> 
-
-### Cybersecurity
-
-* <img src="./Cybersecurity.png" height="25"/> Cybersecurity fundamentals
-* <img src="./kali.png" height="25"/> Security & system exploration
-
-Currently Focused On
-
-* Deepening my **Go** knowledge
-* Building **backend applications**
-* Learning **PostgreSQL & databases**
-* Developing **REST APIs**
-* Improving my **cybersecurity** skills
-* Building real-world projects
-
----
-
-Technologies
+### Aspiring Software Engineer · Future Full-Stack Developer
 
 ```text
-Go          █████████░
-HTML/CSS    █████████░
-Linux       █████████░
-Fedora      █████████░
-Cybersecurity ███████░░░
+Building my skills.
+Exploring technology.
+Creating my future.
 ```
 
----
+I'm an aspiring Software Engineer from Uzbekistan 🇺🇿 with a strong interest in building modern applications and understanding how software works behind the scenes.
 
-## <img src="./statistic.png" height="25"/> My Goal
+Currently exploring Go, web development, and the fundamentals of software engineering.
 
-> **Become a strong software engineer capable of building secure, scalable, and reliable systems.**
-
-I'm currently focused on improving through **consistent learning, real projects, and hands-on problem solving.**
+My goal is to become a skilled Full-Stack Developer and build real-world applications.
 
 ---
 
-## <img src="./Smile.png" height="25"/> Let's Connect
+### ⚡ Technologies & Skills
 
-I'm always open to learning, collaborating, and working on interesting projects.
+**Currently Working With**
 
-<img src="./hello.gif" heigh="200" with="400"/>
+
+\
+
+
+**Exploring**
+
+
+
+**Tools & Environment**
+
+
+\
+
+
+---
+
+### 🎯 My Learning Journey
+
+- [x] Go fundamentals
+- [x] HTML & CSS fundamentals
+- [ ] JavaScript
+- [ ] React development
+- [ ] Algorithms & Data Structures
+- [ ] Backend Engineering
+- [ ] Databases & SQL
+- [ ] Cybersecurity fundamentals
+- [ ] Full-Stack Development
+
+---
+
+### 🚀 Projects
+
+I'm building projects to improve my programming skills and gain practical experience.
+
+- **GoBirga** — Exploring real-world application development.
+- **Employee Salary Calculator** — Practicing programming with Go.
+
+---
+
+### 📊 GitHub Overview
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=firdavs069&show_icons=true&theme=transparent&hide_border=true&title_color=00ADD8&icon_color=00ADD8&text_color=ffffff](https://github-readme-stats.vercel.app/api?username=firdavs069\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00ADD8\&icon_color=00ADD8\&text_color=ffffff)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069&layout=compact&theme=transparent&hide_border=true&title_color=00ADD8&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00ADD8\&text_color=ffffff)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=firdavs069&theme=transparent&hide_border=true&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8](https://streak-stats.demolab.com?user=firdavs069\&theme=transparent\&hide_border=true\&ring=00ADD8\&fire=00ADD8\&currStreakLabel=00ADD8)" /> \</p>
+
+---
+
+### 🌐 Connect With Me
+
+
+\
+
+
+---
+
+\<p align="center">
+&#x20; \<i>"Consistency builds expertise."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=firdavs069&style=flat-square&color=00ADD8&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=firdavs069\&style=flat-square\&color=00ADD8\&label=PROFILE+VIEWS)" />
+\</p>
+
