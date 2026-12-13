@@ -13,11 +13,9 @@ I enjoy turning ideas into working products and continuously improving my techni
 ### Backend & Programming
 
 * <img src="./go.png" height="25"/>
-* <img src="./js.png" height="25"/>
 
 ### Frontend
 
-* <img src="./raect.png" height="25"/> 
 * <img src="./html.png" height="25"/> 
 * <img src="./css.png" height="25"/> 
 
@@ -37,7 +35,6 @@ I enjoy turning ideas into working products and continuously improving my techni
 * Building **backend applications**
 * Learning **PostgreSQL & databases**
 * Developing **REST APIs**
-* Understanding **concurrency & system design**
 * Improving my **cybersecurity** skills
 * Building real-world projects
 
@@ -47,13 +44,10 @@ I enjoy turning ideas into working products and continuously improving my techni
 
 ```text
 Go          █████████░
-JavaScript  ████████░░
-React       ███████░░░
 HTML/CSS    █████████░
 Linux       █████████░
 Fedora      █████████░
 Cybersecurity ███████░░░
-Design      ████████░░
 ```
 
 ---
@@ -64,10 +58,8 @@ This profile contains my:
 
 * <img src="./statistic.png" height="25"/> Personal projects
 * <img src="./kompyuter.png" height="25"/> Backend experiments
-* <img src="./design.png" height="25"/> Web applications
 *  Cybersecurity projects
 * <img src="./Cybersecurity.png" height="25"/> Learning experiments
-* <img src="./digital.png" height="25"/>  Design work
 
 ---
 
