@@ -14,7 +14,7 @@
 
 <h3>I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm building strong programming foundations and working toward becoming a Full-Stack Developer.</h3>
 
-<h4>🌱 Currently learning: Go, HTML, CSS, and JavaScript.</h4>
+<h4>🌱 Strengthening my Go, HTML, and CSS fundamentals; JavaScript is next.</h4>
 <h4>🔭 Exploring: Backend development and modern web technologies.</h4>
 <h4>🐧 Interests: Linux and cybersecurity.</h4>
 <h4>🎯 My goal: Build useful, reliable software.</h4>
@@ -27,11 +27,13 @@
 
 <h3>Core skills &amp; tools</h3>
 
-<img src="https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode&theme=dark" alt="Go, HTML, CSS, Git, GitHub, Linux and VS Code" />
+<a href="https://github.com/tandpfun/skill-icons" title="Skill Icons documentation"><img src="https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode&theme=dark" alt="Go, HTML, CSS, Git, GitHub, Linux and VS Code" /></a>
 
 <h3>Next to learn</h3>
 
-<img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="JavaScript and React — planned learning path" />
+<sub>These are learning goals, not skills I claim to have mastered.</sub>
+
+<a href="https://github.com/tandpfun/skill-icons" title="Skill Icons documentation"><img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="JavaScript and React — planned learning path" /></a>
 
 </div>
 
