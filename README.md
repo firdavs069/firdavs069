@@ -25,13 +25,13 @@
 
 <div align="center">
 
-<h3>Currently working with</h3>
+<h3>Core skills &amp; tools</h3>
 
 <img src="https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode&theme=dark" alt="Go, HTML, CSS, Git, GitHub, Linux and VS Code" />
 
-<h3>Exploring</h3>
+<h3>Next to learn</h3>
 
-<img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="JavaScript and React" />
+<img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="JavaScript and React — planned learning path" />
 
 </div>
 
