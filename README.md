@@ -1,6 +1,6 @@
 # Hi, I'm Firdavs <img src="./Smile.png" height="25"/> <img src="./gif.gif" width="42" heigh="25" align="right"/>
 
-### <img src="./kompyuter.png " height="30"/> Developer | Cybersecurity Enthusiast | Designer
+### <img src="./kompyuter.png " height="25"/> Developer | Software Engineer
 
 I'm a developer focused on building practical software, learning backend engineering, and exploring cybersecurity.
 
