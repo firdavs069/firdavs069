@@ -2,24 +2,24 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,35:312E81,70:7C3AED,100:DB2777&height=240&section=header&text=Firdavs%20Bakiyev&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Aspiring%20Software%20Engineer&descAlignY=58&descSize=19&animation=twinkling" width="100%" alt="Firdavs Bakiyev" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Future+Full-Stack+Developer;Learning+Go+%7C+HTML+%7C+CSS;Always+Building%2C+Always+Learning" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Future+Full-Stack+Developer;Learning+Go+%7C+HTML+%7C+CSS;Always+Building%2C+Always+Learning" alt="Animated introduction" />
 
 </div>
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=68&section=header&text=About%20Me&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="About Me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=88&section=header&text=About%20Me&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="About Me" />
 
-I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm building my programming foundations and working toward becoming a Full-Stack Developer.
+**I'm Firdavs**, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm building strong programming foundations and working toward becoming a Full-Stack Developer.
 
-- 🌱 Currently learning Go, HTML, CSS, and JavaScript.
-- 🔭 Exploring backend development and web technologies.
-- 🐧 I enjoy learning about Linux and cybersecurity.
-- 🎯 My goal is to build useful, reliable software.
+- 🌱 **Currently learning:** Go, HTML, CSS, and JavaScript.
+- 🔭 **Exploring:** Backend development and modern web technologies.
+- 🐧 **Interests:** Linux and cybersecurity.
+- 🎯 **My goal:** Build useful, reliable software.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=68&section=header&text=Technologies%20%26%20Tools&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Technologies and Tools" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Technologies%20%26%20Tools&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Technologies and Tools" />
 
 <div align="center">
 
@@ -35,12 +35,12 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:9333EA&height=68&section=header&text=GitHub%20Statistics&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="GitHub Statistics" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:9333EA&height=88&section=header&text=GitHub%20Statistics&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="GitHub Statistics" />
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=firdavs069&show_icons=true&hide_border=true&bg_color=090B1A&title_color=C4B5FD&icon_color=F472B6&text_color=E2E8F0" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069&layout=compact&hide_border=true&bg_color=090B1A&title_color=C4B5FD&text_color=E2E8F0" alt="Top languages" />
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=firdavs069&show_icons=true&hide_border=true&bg_color=090B1A&title_color=C4B5FD&icon_color=F472B6&text_color=E2E8F0" alt="GitHub stats" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069&layout=compact&hide_border=true&bg_color=090B1A&title_color=C4B5FD&text_color=E2E8F0" alt="Top languages" />
 <br/>
 <img src="https://streak-stats.demolab.com?user=firdavs069&theme=tokyonight&hide_border=true&background=090B1A&ring=A78BFA&fire=F472B6&currStreakLabel=C4B5FD" alt="GitHub contribution streak" />
 
@@ -48,7 +48,7 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=68&section=header&text=Contribution%20Snake&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Contribution Snake" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Contribution%20Snake&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Contribution Snake" />
 
 <div align="center">
 
@@ -58,7 +58,7 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=68&section=header&text=Learning%20Journey&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Learning Journey" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=88&section=header&text=Learning%20Journey&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Learning Journey" />
 
 - Go fundamentals — strengthening my basics
 - HTML and CSS fundamentals
@@ -72,15 +72,15 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=68&section=header&text=Currently%20Growing&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Currently Growing" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Currently%20Growing&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Currently Growing" />
 
-I'm focused on strengthening my programming fundamentals and becoming a better Software Engineer.
+**My focus:** Strengthening my programming fundamentals and growing as a Software Engineer.
 
 Learning step by step, building experience, and preparing to create my first real-world projects.
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=68&section=header&text=Connect%20With%20Me&fontSize=25&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Connect With Me" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=88&section=header&text=Connect%20With%20Me&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Connect With Me" />
 
 <div align="center">
 
