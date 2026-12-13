@@ -1,6 +1,6 @@
 # Hi, I'm Firdavs <img src="./Smile.png" height="25"/> <img src="./gif.gif" width="42" heigh="25" align="right"/>
 
-### <img src="./kompyuter.png " height="25"/> Developer | Software Engineer
+Developer | Software Engineer
 
 I'm a developer focused on building practical software, learning backend engineering, and exploring cybersecurity.
 
@@ -8,7 +8,7 @@ I enjoy turning ideas into working products and continuously improving my techni
 
 ---
 
-## <img src="./statistic.png" height="42"/> What I Work With
+What I Work With
 
 ### Backend & Programming
 
@@ -24,7 +24,7 @@ I enjoy turning ideas into working products and continuously improving my techni
 * <img src="./Cybersecurity.png" height="25"/> Cybersecurity fundamentals
 * <img src="./kali.png" height="25"/> Security & system exploration
 
-## <img src="./focused.png" height="25"/>  Currently Focused On
+Currently Focused On
 
 * Deepening my **Go** knowledge
 * Building **backend applications**
@@ -35,7 +35,7 @@ I enjoy turning ideas into working products and continuously improving my techni
 
 ---
 
-## <img src="./Technologies.png" height="25"/>  Technologies
+Technologies
 
 ```text
 Go          █████████░
