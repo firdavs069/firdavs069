@@ -24,11 +24,6 @@ I enjoy turning ideas into working products and continuously improving my techni
 * <img src="./Cybersecurity.png" height="25"/> Cybersecurity fundamentals
 * <img src="./kali.png" height="25"/> Security & system exploration
 
-### Operating Systems
-* <img src="./acer.png" height="25"/> **My device**
-* <img src="./linux.png" height="25"/> **Linux**
-* <img src="./fedora.png" height="25"/> **Fedora**
-
 ## <img src="./focused.png" height="25"/>  Currently Focused On
 
 * Deepening my **Go** knowledge
