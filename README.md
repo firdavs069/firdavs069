@@ -31,14 +31,6 @@ I enjoy turning ideas into working products and continuously improving my techni
 * <img src="./linux.png" height="25"/> **Linux**
 * <img src="./fedora.png" height="25"/> **Fedora**
 
-### Design
-
-* <img src="./ux.png" height="25"/>
-* <img src="./design.png" height="25"/> 
-* <img src="./digital.png" height="25"/> 
-
----
-
 ## <img src="./focused.png" height="25"/>  Currently Focused On
 
 * Deepening my **Go** knowledge
