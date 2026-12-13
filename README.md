@@ -21,7 +21,7 @@
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Technologies%20%26%20Tools&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Technologies and Tools" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Tech%20Stack&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Technologies and Tools" />
 
 <div align="center">
 
