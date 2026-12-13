@@ -1,4 +1,4 @@
-\<!-- ═══════════════ HEADER ═══════════════ -->
+\<!-- HEADER -->
 
 \<div align="center">
 
@@ -17,15 +17,17 @@ name: Firdavs Bakiyev
 location: Uzbekistan 🇺🇿
 role: Aspiring Software Engineer
 goal: Full-Stack Developer
+
 currently_learning:
   - Go
-  - HTML & CSS
+  - HTML
+  - CSS
   - JavaScript
-  - Software Engineering
+
 interests:
-  - Cybersecurity
+  - Software Engineering
   - Backend Development
-  - Technology
+  - Cybersecurity
   - Linux
 ```
 
@@ -39,11 +41,11 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 \<div align="center">
 
-### Currently Working With
+**Currently Working With**
 
 \<img src="[https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode\&theme=dark)" />
 
-### Exploring
+**Exploring**
 
 \<img src="[https://skillicons.dev/icons?i=react,js&theme=dark](https://skillicons.dev/icons?i=react,js\&theme=dark)" />
 
@@ -51,7 +53,7 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 ---
 
-## 📈 My GitHub Stats
+## 📊 GitHub Statistics
 
 \<div align="center">
 
@@ -59,7 +61,7 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069&layout=compact&hide_border=true&bg_color=050505&title_color=00ADD8&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=firdavs069\&layout=compact\&hide_border=true\&bg_color=050505\&title_color=00ADD8\&text_color=ffffff)" />
 
-\<img width="65%" src="[https://streak-stats.demolab.com?user=firdavs069&theme=black-ice&hide_border=true&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8](https://streak-stats.demolab.com?user=firdavs069\&theme=black-ice\&hide_border=true\&ring=00ADD8\&fire=00ADD8\&currStreakLabel=00ADD8)" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=firdavs069&theme=black-ice&hide_border=true&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8](https://streak-stats.demolab.com?user=firdavs069\&theme=black-ice\&hide_border=true\&ring=00ADD8\&fire=00ADD8\&currStreakLabel=00ADD8)" />
 
 \</div>
 
@@ -69,16 +71,16 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/firdavs069/firdavs069/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/firdavs069/firdavs069/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
+\<img src="[https://raw.githubusercontent.com/firdavs069/firdavs069/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/firdavs069/firdavs069/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake" />
 
 \</div>
 
 ---
 
-## 🎯 Currently Learning
+## 🎯 Learning Journey
 
 - [x] Go fundamentals
-- [x] HTML & CSS
+- [x] HTML & CSS fundamentals
 - [ ] JavaScript
 - [ ] React
 - [ ] Algorithms & Data Structures
@@ -100,7 +102,7 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 \<div align="center">
 
-\<a href="[https://github.com/firdavs069](https://github.com/firdavs069)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/firdavsgolang](https://instagram.com/firdavsgolang)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a> \<a href="[https://t.me/firdavs_dark](https://t.me/firdavs_dark)"> \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
+\<a href="[https://github.com/firdavs069](https://github.com/firdavs069)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/firdavsgolang](https://instagram.com/firdavsgolang)">   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a> \<a href="[https://t.me/firdavs_dark](https://t.me/firdavs_dark)">   \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
 
 \<br/>\<br/>
 
@@ -108,7 +110,9 @@ Currently improving my programming fundamentals and exploring the world of softw
 
 \<br/>\<br/>
 
-**"Dream big. Build consistently. Never stop learning."**
+\<i>"Dream big. Build consistently. Never stop learning."\</i>
+
+\<br/>\<br/>
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,50:003B46,100:050505&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00ADD8,50:003B46,100:050505\&height=120\&section=footer)" width="100%" />
 
