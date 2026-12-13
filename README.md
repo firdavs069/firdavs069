@@ -10,12 +10,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=88&section=header&text=About%20Me&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="About Me" />
 
-**I'm Firdavs**, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm building strong programming foundations and working toward becoming a Full-Stack Developer.
+<h3>I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm building strong programming foundations and working toward becoming a Full-Stack Developer.</h3>
 
-- 🌱 **Currently learning:** Go, HTML, CSS, and JavaScript.
-- 🔭 **Exploring:** Backend development and modern web technologies.
-- 🐧 **Interests:** Linux and cybersecurity.
-- 🎯 **My goal:** Build useful, reliable software.
+<h4>🌱 Currently learning: Go, HTML, CSS, and JavaScript.</h4>
+<h4>🔭 Exploring: Backend development and modern web technologies.</h4>
+<h4>🐧 Interests: Linux and cybersecurity.</h4>
+<h4>🎯 My goal: Build useful, reliable software.</h4>
 
 ---
 
@@ -23,11 +23,11 @@
 
 <div align="center">
 
-**Currently working with**
+<h3>Currently working with</h3>
 
 <img src="https://skillicons.dev/icons?i=go,html,css,git,github,linux,vscode&theme=dark" alt="Go, HTML, CSS, Git, GitHub, Linux and VS Code" />
 
-**Exploring**
+<h3>Exploring</h3>
 
 <img src="https://skillicons.dev/icons?i=js,react&theme=dark" alt="JavaScript and React" />
 
@@ -60,23 +60,22 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,50:6D28D9,100:DB2777&height=88&section=header&text=Learning%20Journey&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Learning Journey" />
 
-- Go fundamentals — strengthening my basics
-- HTML and CSS fundamentals
-- JavaScript
-- React
-- Algorithms and Data Structures
-- Backend Engineering
-- Databases and SQL
-- Cybersecurity fundamentals
-- Full-Stack Development
+<h3>🟣 Go fundamentals — strengthening my basics</h3>
+<h3>🟣 HTML and CSS fundamentals</h3>
+<h3>🟣 JavaScript</h3>
+<h3>🟣 React</h3>
+<h3>🟣 Algorithms and Data Structures</h3>
+<h3>🟣 Backend Engineering</h3>
+<h3>🟣 Databases and SQL</h3>
+<h3>🟣 Cybersecurity fundamentals</h3>
+<h3>🟣 Full-Stack Development</h3>
 
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,50:4338CA,100:0891B2&height=88&section=header&text=Currently%20Growing&fontSize=33&fontColor=FFFFFF&fontAlignY=55&animation=fadeIn" width="100%" alt="Currently Growing" />
 
-**My focus:** Strengthening my programming fundamentals and growing as a Software Engineer.
-
-Learning step by step, building experience, and preparing to create my first real-world projects.
+<h3>My focus is strengthening my programming fundamentals and growing as a Software Engineer.</h3>
+<h3>Learning step by step, building experience, and preparing to create my first real-world projects.</h3>
 
 ---
 
