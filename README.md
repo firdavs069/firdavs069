@@ -62,7 +62,7 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ## 🎯 Learning Journey
 
-- [x] Go fundamentals
+- [ ] Go fundamentals — strengthening my basics
 - [x] HTML and CSS fundamentals
 - [ ] JavaScript
 - [ ] React
@@ -74,10 +74,11 @@ I'm Firdavs, an aspiring Software Engineer from Uzbekistan 🇺🇿. I'm buildin
 
 ---
 
-## 🚀 Projects
+## 🌱 Currently Growing
 
-- **GoBirga** — A project I'm exploring as I grow my software development skills.
-- **Employee Salary Calculator** — A practical project built while learning Go.
+I'm focused on strengthening my programming fundamentals and becoming a better Software Engineer.
+
+Learning step by step, building experience, and preparing to create my first real-world projects.
 
 ---
 
