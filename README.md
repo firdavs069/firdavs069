@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/firdavs069/firdavs069/main/assets/animated-logo.svg" width="420" alt="Animated Firdavs logo" />
+<img src="https://raw.githubusercontent.com/firdavs069/firdavs069/main/assets/animated-logo.svg" width="420" alt="Animated 7066 logo" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,35:312E81,70:7C3AED,100:DB2777&height=240&section=header&text=Firdavs%20Bakiyev&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Aspiring%20Software%20Engineer&descAlignY=58&descSize=19&animation=twinkling" width="100%" alt="Firdavs Bakiyev" />
 
